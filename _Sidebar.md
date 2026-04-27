@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andomatthew1234/metrabase/main/brand.png" width="40" height="40" alt="Logo">
+  <br>
+</p>
+
 ### [[Metrabase Home|Home]]
 
 ---
