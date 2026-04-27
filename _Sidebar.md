@@ -4,7 +4,7 @@
 
 **Getting Started**
 * [[Installation Guide|Installation-Guide]]
-* [[System Requirements|Home#prerequisites-for-developers]]
+* [[System Requirements|Requirements]]
 * [[Check out the Discord|https://discord.gg/Dp8skt7JJe]]
 
 **Documentation**
