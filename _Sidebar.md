@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/andomatthew1234/metrabase/main/brand.png" width="80" height="80" alt="Logo">
+  <img src="https://raw.githubusercontent.com/andomatthew1234/metrabase/main/brand.png" width="260" height="260" alt="Logo">
   <br>
 </p>
 
