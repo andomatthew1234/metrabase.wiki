@@ -5,6 +5,7 @@
 **Getting Started**
 * [[Installation Guide|Installation-Guide]]
 * [[System Requirements|Home#prerequisites-for-developers]]
+* [[Check out the Discord|https://discord.gg/Dp8skt7JJe]]
 
 **Documentation**
 * [[Usage & FAQ|Usage-and-FAQ]]
