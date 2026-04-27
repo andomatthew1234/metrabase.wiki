@@ -21,5 +21,4 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/andomatthew1234/metrabase/main/icon.ico" width="40" height="40" alt="Logo">
   <br>
-  <b>v1.1.0</b>
 </p>
